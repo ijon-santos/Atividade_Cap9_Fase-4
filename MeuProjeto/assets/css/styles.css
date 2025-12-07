@@ -1,0 +1,60 @@
+* {
+font-family: 'Open Sans', sans-serif;
+color: #B19D2B;
+}
+body {
+    background-color: var(--bs-gray-700);
+    color-scheme: var(dark);
+    color: var(--color-fintech-primary);
+    padding: 1rem;
+    font-size: 1.6rem;
+}
+.logo-text {
+  font-size: 1.8rem;
+  color: #B19D2B;
+  font-weight: 800;
+}
+
+.logo-icon {
+  color: var(--bg-blue-1);
+}
+
+.my-mt {
+  margin-top: var(--margin-top);
+}
+
+.nav-item a {
+    color: #B19D2B;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.my-title {
+  color: var(--bg-blue-1);
+  font-weight: 700;
+}
+
+.bg-blue-2 {
+  background-color: var(--bg-blue-2);
+}
+
+.card {
+    transition: .5s;
+}
+
+
+.card:hover  {
+    transform: scale(1.1);
+}   
+
+textarea {
+  resize: none;
+  height: 130px;
+}
+
+@media (max-width: 768px) {
+  #sobre{
+    text-align: center;
+  }
+}
+

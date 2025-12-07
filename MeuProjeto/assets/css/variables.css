@@ -1,0 +1,16 @@
+:root {
+
+    --margin-top: 100px;
+    /* Primária - Ação principal, títulos, links ativos, botões primários. */
+    --color-fintech-primary: #B19D2B; 
+    /* Fundo Principal - Página e Áreas Gerais */ 
+    --color-fintech-body-bg: var(--bs-gray-700);
+    /* Secundária - Elementos de destaque, botões secundários, links secundários. */
+    --color-fintech-surface: var(--bs-gray-800);
+    /* Texto Principal - Todo o texto para alto contraste. */
+    --color-fintech-text: var(--bs-white);
+    /* Texto Secundário - Texto de apoio, descrições, informações menos importantes. */
+    --color-fintech-text-secondary: var(--bs-gray-400);
+    /* Bordas/Linhas - Divisórias, bordas de caixas, linhas de separação. */
+    --color-fintech-border: var(--bs-gray-600);
+}
